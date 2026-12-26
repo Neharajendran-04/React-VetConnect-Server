@@ -187,7 +187,62 @@
       "reviews": 114,
       "availability": "Fully Booked",
       "image": "https://randomuser.me/api/portraits/women/29.jpg"
-    }
+    },
+    {
+  "id": "6",
+  "name": "Dr. Michael Anderson",
+  "specialty": "Veterinary Cardiologist",
+  "clinic": "VetConnect Animal Clinic",
+  "experience": "9 years experience",
+  "rating": 4.9,
+  "reviews": 142,
+  "availability": "Available",
+  "image": "https://randomuser.me/api/portraits/men/52.jpg"
+},
+{
+  "id": "7",
+  "name": "Dr. Rachel Green",
+  "specialty": "Veterinary Ophthalmologist",
+  "clinic": "Happy Paws Veterinary Clinic",
+  "experience": "7 years experience",
+  "rating": 4.8,
+  "reviews": 106,
+  "availability": "Fully Booked",
+  "image": "https://randomuser.me/api/portraits/women/52.jpg"
+},
+{
+  "id": "8",
+  "name": "Dr. David Miller",
+  "specialty": "Veterinary Orthopedic Surgeon",
+  "clinic": "Care & Cure Animal Hospital",
+  "experience": "12 years experience",
+  "rating": 4.9,
+  "reviews": 178,
+  "availability": "Available",
+  "image": "https://randomuser.me/api/portraits/men/62.jpg"
+},
+{
+  "id": "9",
+  "name": "Dr. Anita Sharma",
+  "specialty": "Veterinary Nutritionist",
+  "clinic": "Pawsome Pet Care",
+  "experience": "6 years experience",
+  "rating": 4.7,
+  "reviews": 91,
+  "availability": "Available",
+  "image": "https://randomuser.me/api/portraits/women/63.jpg"
+},
+{
+  "id": "10",
+  "name": "Dr. Robert Taylor",
+  "specialty": "Veterinary Neurologist",
+  "clinic": "VetConnect Animal Clinic",
+  "experience": "11 years experience",
+  "rating": 4.8,
+  "reviews": 135,
+  "availability": "Fully Booked",
+  "image": "https://randomuser.me/api/portraits/men/75.jpg"
+}
   ],
   "appointments": [
     {
