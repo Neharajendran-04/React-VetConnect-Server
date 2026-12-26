@@ -1,3 +1,4 @@
+
 {
   "users": [
     {
@@ -140,7 +141,7 @@
       "experience": "8 years experience",
       "rating": 4.9,
       "reviews": 124,
-      "availability": "Available Today",
+      "availability": "Available",
       "image": "https://randomuser.me/api/portraits/women/44.jpg"
     },
     {
@@ -151,7 +152,7 @@
       "experience": "6 years experience",
       "rating": 4.8,
       "reviews": 98,
-      "availability": "Available Today",
+      "availability": "Available",
       "image": "https://randomuser.me/api/portraits/men/32.jpg"
     },
     {
@@ -162,7 +163,7 @@
       "experience": "10 years experience",
       "rating": 4.9,
       "reviews": 156,
-      "availability": "Available Tomorrow",
+      "availability": "Available",
       "image": "https://randomuser.me/api/portraits/women/68.jpg"
     },
     {
@@ -173,7 +174,7 @@
       "experience": "5 years experience",
       "rating": 4.7,
       "reviews": 87,
-      "availability": "Available Today",
+      "availability": "Available",
       "image": "https://randomuser.me/api/portraits/men/45.jpg"
     },
     {
@@ -241,7 +242,7 @@
       "appointmentTime": "10:30 AM",
       "appointmentType": "In-Clinic Visit",
       "reason": "Medical checkup",
-      "status": "Confirmed",
+      "status": "Completed",
       "id": "62QYMPWtFtQ"
     },
     {
@@ -252,7 +253,7 @@
       "appointmentTime": "02:00 PM",
       "appointmentType": "In-Clinic Visit",
       "reason": "Skin irritation and allergy consultation",
-      "status": "Pending",
+      "status": "Completed",
       "id": "APT-ALEX-01"
     },
     {
@@ -285,7 +286,7 @@
       "appointmentTime": "11:30 AM",
       "appointmentType": "In-Clinic Visit",
       "reason": "Dental examination",
-      "status": "Pending",
+      "status": "Completed",
       "id": "APT-SARAH-02"
     },
     {
@@ -296,7 +297,7 @@
       "appointmentTime": "04:00 PM",
       "appointmentType": "Home Visit",
       "reason": "General consultation",
-      "status": "Confirmed",
+      "status": "Completed",
       "id": "APT-JOHN-01"
     }
   ],
